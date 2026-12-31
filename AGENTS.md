@@ -15,4 +15,6 @@ Consulta [el modelo](docs/pt-02.1/modelo.md) y [los criterios ratificados](docs/
 
 - Para documentación visual, aplicar [la identidad común](docs/identidad-visual.md). Preservar los tokens originales y las fuentes nativas de CS1 hasta validación. No publicar los recursos candidatos ni incorporar dependencias de diseño antes de verificar sus permisos y su aprobación.
 
-- Consultar los [contratos PT-02.2 en revisión](docs/pt-02.2/Contratos_PT-02.2.md); preservar P01–P04 ratificadas y distinguirlas del estado pendiente de CT01–CT05 y A01–A46. No convertir la especificación en código ni fijar APIs sin PT-03.
+- Consultar los [contratos PT-02.2 ratificados](docs/pt-02.2/Contratos_PT-02.2.md); preservar P01–P04, CT01–CT05 y A01–A46 ratificados; los casos permanecen sin ejecutar en CS1 y E01–E11 pendientes de PT-03. No convertir la especificación en código ni fijar APIs sin PT-03.
+
+Para reanudar trabajo, consulta [STATE.md](STATE.md) en el SHA del último corte privado antes de editar.

@@ -21,4 +21,8 @@ ZTM adopta el sistema documental común Zelds CS1 Mods. Consulta [la especificac
 
 ## Contratos PT-02.2
 
-[Especificación detallada en revisión](docs/pt-02.2/README.md). P01–P04 ratificadas; cinco contratos y 46 casos pendientes de ratificación específica, y 11 verificaciones técnicas para PT-03. Se mantienen los requisitos y la identidad visual anteriores.
+[Especificación ratificada documentalmente](docs/pt-02.2/README.md). P01–P04, cinco contratos y 46 casos ratificados; los casos no se han ejecutado en CS1 y las 11 verificaciones técnicas permanecen pendientes de PT-03. Se mantienen los requisitos y la identidad visual anteriores.
+
+## Continuidad
+
+[Estado documental vigente](STATE.md).

@@ -1,6 +1,6 @@
 # PT-02.2 · Contratos funcionales de Zeld Transit Manager
 
-WF-PT-0001. Piloto de autobuses urbanos. Especificación detallada en revisión. P01–P04 ratificadas por el titular en PT-02.2-RAT. CT01–CT05 y A01–A46 permanecen pendientes de ratificación específica y los casos no se han ejecutado en CS1. Conserva M01–M04, PT-D01–D60, los 16 criterios F ratificados, BL01 e identidad documental Zelds CS1 Mods. No amplía N16 ni decide interfaces del juego.
+WF-PT-0001. Piloto de autobuses urbanos. Especificación ratificada documentalmente en PT-02.2-RAT-CIERRE. P01–P04 ratificadas en PT-02.2-RAT. CT01–CT05 y A01–A46 ratificados por el titular como especificaciones; los 46 casos no se han ejecutado en CS1. Conserva M01–M04, PT-D01–D60, los 16 criterios F ratificados, BL01 e identidad documental Zelds CS1 Mods. No amplía N16 ni decide interfaces del juego.
 
 Los cinco contratos usan entidades del glosario vigente. Cada observación debe identificar ciudad, línea, entidad pertinente, instante o corte coherente, fuente y grado de certeza. Una identidad es estable solo si la continuidad de la entidad está acreditada. El ID numérico, nombre y posición son datos descriptivos por sí solos. Las observaciones no son órdenes persistentes. Cada opción propia queda circunscrita al propietario y ámbito identificados.
 
