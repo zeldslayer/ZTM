@@ -1,6 +1,6 @@
 # PT-02.2 · Contratos funcionales de Zeld Transit Manager
 
-WF-PT-0001. Piloto de autobuses urbanos. Especificación detallada para ratificación. Conserva M01–M04, PT-D01–D60, los 16 criterios F ratificados, BL01 e identidad documental Zelds CS1 Mods. No amplía N16 ni decide interfaces del juego.
+WF-PT-0001. Piloto de autobuses urbanos. Especificación detallada en revisión. P01–P04 ratificadas por el titular en PT-02.2-RAT. CT01–CT05 y A01–A46 permanecen pendientes de ratificación específica y los casos no se han ejecutado en CS1. Conserva M01–M04, PT-D01–D60, los 16 criterios F ratificados, BL01 e identidad documental Zelds CS1 Mods. No amplía N16 ni decide interfaces del juego.
 
 Los cinco contratos usan entidades del glosario vigente. Cada observación debe identificar ciudad, línea, entidad pertinente, instante o corte coherente, fuente y grado de certeza. Una identidad es estable solo si la continuidad de la entidad está acreditada. El ID numérico, nombre y posición son datos descriptivos por sí solos. Las observaciones no son órdenes persistentes. Cada opción propia queda circunscrita al propietario y ámbito identificados.
 
@@ -42,7 +42,7 @@ Los cinco contratos usan entidades del glosario vigente. Cada observación debe 
 | Cualquier estado | Sin alternativa elegible | Exponer falta de oferta demostrada o disponibilidad desconocida. No ordenar despacho adicional ni reintentar ilimitadamente. |
 | Modalidad sin depósito | Abrir panel | No mostrar selector de depósito aplicable, no almacenar origen ficticio. Fuera del piloto no habilitar intervención. |
 
-**Política de alternativas.** Si hay varias parejas compatibles y no existe preferencia activa válida, se conserva la decisión ordinaria del juego cuando ello pueda verificarse. Propuesta P02: ZTM no promete ranking, distancia mínima, reparto ni despacho propio durante el piloto. Si el juego no ofrece una frontera que garantice exclusión de candidatos inválidos, declarar la capacidad condicionada y mantener la intervención deshabilitada. No confundir permitir el flujo nativo con certificar que cumple la selección propia.
+**Política de alternativas.** Si hay varias parejas compatibles y no existe preferencia activa válida, se conserva la decisión ordinaria del juego cuando ello pueda verificarse. Disposición ratificada P02: ZTM no promete ranking, distancia mínima, reparto ni despacho propio durante el piloto. Si el juego no ofrece una frontera que garantice exclusión de candidatos inválidos, declarar la capacidad condicionada y mantener la intervención deshabilitada. No confundir permitir el flujo nativo con certificar que cumple la selección propia.
 
 **Recuperación y aceptación.** Eventos de recuperación no deben sustituir origen de unidades ya activas ni trasladar vehículos. Un origen histórico puede mantenerse si se acredita aunque el edificio ya no exista. No escribir estado de VS ni reconstruir un origen por coincidencia numérica. Casos A13–A21.
 
@@ -63,13 +63,13 @@ Los cinco contratos usan entidades del glosario vigente. Cada observación debe 
 
 **Invariantes.** Selección de línea y reglas por edificio tienen ámbitos distintos. Una excepción local externa no autoriza un modelo excluido por la lista personalizada. Un modelo ausente difiere de uno incompatible, excluido o desconocido. La capacidad se expresa en plazas/vehículo, no ocupación ni pasajeros transportados. Un ajuste global propio de capacidad está fuera de alcance (D28); no escribir ajustes de AVO, VS ni valores globales de modelos. Repetir con complementos ausentes; no introducir una dependencia obligatoria.
 
-**Recuperación y aceptación.** Ante identidad de modelo dudosa, preservar entrada pero no reactivar por nombre parecido (P03). No se define orden, proporciones ni mínimo distinto de la propuesta P01 para una lista confirmada como personalizada. La lista vacía explícita todavía no equivale a automático: se propone rechazar guardar una selección vacía, conservando la última válida (P01), distinto de una lista antes válida que se agota. Casos A22–A29.
+**Recuperación y aceptación.** Conforme a P03, reactivar una preferencia ausente solo si se acredita continuidad del modelo y compatibilidad. Ante identidad dudosa, preservar y aislar la entrada sin reactivarla por parecido nominal. No se define orden, proporciones ni mínimo distinto de la disposición ratificada P01 para una lista confirmada como personalizada. La lista vacía explícita todavía no equivale a automático: se rechaza guardar una selección vacía, conservando la última válida (P01), distinto de una lista antes válida que se agota. Casos A22–A29.
 
 ## CT04 · Diagnóstico operativo e interoperabilidad (F096 F097 F098)
 
 **Entradas.** O, A, P y S únicos de CT01 en el mismo corte; modo y preferencias; estado de instalaciones; evaluación técnica/capacidad; fuentes externas VS y AVO disponibles o no. El dato debe ser actual para el corte evaluado. Una hipótesis se etiqueta como tal, sin atribuirla causalmente por correlación.
 
-**Cálculo de diagnóstico.** Déficit de servicio D=max(0,O−A). Necesidad sin cubrir N=max(0,O−A−P−S). O, A, P y S deben ser enteros no negativos verificables; O manual debe además ser positivo y estar dentro de rango. Si S no se puede verificar y O,A,P son completos, N pertenece a [0,max(0,O−A−P)]. Si O o A no se verifican, omitir D y N. Si O y A son completos pero P no, se conserva D y N es desconocida. Si A y P no se pueden separar, no se presentan como exactos. Cuando el intervalo colapsa a [0,0], se puede indicar que la cobertura observada basta, manteniendo S como desconocida (P04). No extrapolar frecuencia ni emitir órdenes.
+**Cálculo de diagnóstico.** Déficit de servicio D=max(0,O−A). Necesidad sin cubrir N=max(0,O−A−P−S). O, A, P y S deben ser enteros no negativos verificables; O manual debe además ser positivo y estar dentro de rango. Si S no se puede verificar y O,A,P son completos, N pertenece a [0,max(0,O−A−P)]. Si O o A no se verifican, omitir D y N. Si O y A son completos pero P no, se conserva D y N es desconocida. Si A y P no se pueden separar, no se presentan como exactos. Cuando el intervalo colapsa a [0,0], se muestra necesidad 0 como cota demostrada, manteniendo S como desconocida (P04). No extrapolar frecuencia ni emitir órdenes.
 
 | Ejemplo | O | A | P | S | D | N |
 |---|---:|---:|---:|---:|---:|---|

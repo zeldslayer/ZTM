@@ -1,14 +1,14 @@
-# PT-02.2 · Especificación para ratificación
+# PT-02.2-RAT · Ratificación selectiva de P01–P04
 
-Esta etapa define los contratos CT01–CT05 sin modificar los criterios F ratificados ni la identidad visual. Se conserva la base funcional de autobuses urbanos.
+El titular ha ratificado P01–P04. Se conserva la base de autobuses urbanos y la especificación CT01–CT05 en revisión. Los 46 casos A01–A46 permanecen pendientes de ratificación específica y de prueba en CS1.
 
-- Contratos_PT-02.2.md: transiciones, invariantes, intervenciones y recuperación.
-- Indice_contratos.tsv: trazabilidad a F001–F099 del núcleo y escenarios V.
-- Casos_PT-02.2.tsv: 46 casos positivos, adversos y de recuperación, 0 ejecutados en CS1.
-- Decisiones_PT-02.2.tsv: P01–P04 propuestas para aprobación.
-- Evidencia_PT-03.tsv: 11 verificaciones técnicas pendientes de una etapa posterior.
-- Glosario_PT-02.2.md: términos complementarios al glosario PT-02.1.
+- Contratos_PT-02.2.md: transiciones, invariantes, intervenciones y recuperación con P01–P04 incorporadas.
+- Indice_contratos.tsv: estado de los cinco contratos y trazabilidad al núcleo ratificado.
+- Casos_PT-02.2.tsv y Cobertura_F.tsv: casos sin ejecutar y cobertura documental.
+- Decisiones_PT-02.2.tsv: cuatro disposiciones ratificadas y alternativas históricas.
+- Evidencia_PT-03.tsv: 11 verificaciones técnicas pendientes.
+- Glosario_PT-02.2.md: términos complementarios.
 
-Siguiente puerta: PT-02.2-RAT, ratificación de CT01–CT05, A01–A46 y P01–P04. No iniciar PT-03, pruebas del juego ni implementación.
+Siguiente puerta propuesta, PT-02.2-RAT-CIERRE para CT01–CT05 y A01–A46. No se inicia PT-03, implementación ni pruebas del juego.
 
 - Cobertura_F.tsv: matriz derivada de cobertura de los 16 criterios ratificados.
