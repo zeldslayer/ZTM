@@ -2,7 +2,7 @@
 
 **WF-PT-0001 · Autobuses urbanos · 30 de diciembre de 2026**
 
-M01–M04 quedan ratificadas. Los 16 criterios se mantienen formalizados y pendientes de ratificación específica. La aceptación funcional en CS1 sigue sin ejecutar.
+M01–M04 quedan ratificadas. Los 16 criterios han sido ratificados como requisitos de aceptación. La aceptación funcional en CS1 sigue sin ejecutar.
 
 ## Políticas del piloto
 

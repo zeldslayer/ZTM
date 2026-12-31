@@ -10,7 +10,7 @@ Todavía no hay versión instalable. La compatibilidad con el juego y otros gest
 
 - [Modelo funcional y políticas M01–M04](docs/pt-02.1/modelo.md)
 - [Glosario operativo](docs/pt-02.1/glosario.md)
-- [16 criterios propuestos para revisión](docs/pt-02.1/aceptacion.md)
+- [16 criterios de aceptación ratificados](docs/pt-02.1/aceptacion.md)
 - [Agenda de PT-02.2](docs/pt-02.1/siguiente.md)
 
-Las cuatro políticas están ratificadas. Los criterios están pendientes de aprobación y de pruebas en el juego. La licencia queda por definir.
+Las cuatro políticas y los 16 criterios están ratificados como especificación. Las pruebas en el juego quedan pendientes. El código propio se distribuye bajo la licencia MIT. Consulta [la gobernanza](docs/gobernanza.md).

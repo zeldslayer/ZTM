@@ -1,6 +1,6 @@
-# Criterios de aceptación propuestos
+# Criterios de aceptación ratificados
 
-Pendientes de ratificación y de ejecución en CS1. Las referencias M01–M04 remiten al [modelo](modelo.md).
+Ratificados como especificación. Pendientes de ejecución en CS1. Las referencias M01–M04 remiten al [modelo](modelo.md).
 
 
 Cada criterio se evalúa por separado. Si falta evidencia para distinguir dos resultados, registrar la limitación. Los enlaces a escenarios indican cobertura parcial.

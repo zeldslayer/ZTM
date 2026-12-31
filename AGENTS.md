@@ -9,4 +9,6 @@
 
 ## Referencias de trabajo
 
-Consulta [el modelo](docs/pt-02.1/modelo.md) y [los criterios propuestos](docs/pt-02.1/aceptacion.md) antes de editar. La agenda de PT-02.2 describe trabajo futuro. Si una modificación afecta a BL01 o C01, contrástala con el corte privado vigente y registra en el PR los identificadores afectados. No adjuntes el archivo privado al PR.
+Consulta [el modelo](docs/pt-02.1/modelo.md) y [los criterios ratificados](docs/pt-02.1/aceptacion.md) antes de editar. La agenda de PT-02.2 describe trabajo futuro. Si una modificación afecta a BL01 o C01, contrástala con el corte privado vigente y registra en el PR los identificadores afectados. No adjuntes el archivo privado al PR.
+
+- Trabaja en ramas por etapa (docs/, feature/, fix/). Integra en main exclusivamente mediante PR autorizado. No fusiones automáticamente. Conserva la licencia MIT para material propio y las reservas sobre terceros.
