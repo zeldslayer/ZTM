@@ -6,3 +6,7 @@
 - Verifica la entrada y la salida recuperada con PQA-01. Informa por separado de pruebas documentales y pruebas en el juego.
 - Mantén fuera del árbol público DLL del juego, recursos o código ajenos sin autorización, partidas, credenciales y archivos privados de trabajo.
 - El alcance actual es documental. La implementación, las pruebas en CS1 y la distribución requieren una etapa posterior autorizada.
+
+## Referencias de trabajo
+
+Consulta [el modelo](docs/pt-02.1/modelo.md) y [los criterios propuestos](docs/pt-02.1/aceptacion.md) antes de editar. La agenda de PT-02.2 describe trabajo futuro. Si una modificación afecta a BL01 o C01, contrástala con el corte privado vigente y registra en el PR los identificadores afectados. No adjuntes el archivo privado al PR.

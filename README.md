@@ -5,3 +5,12 @@ Proyecto en fase de especificación para Cities: Skylines 1. El piloto se centra
 El panel distinguirá el objetivo de una línea, los vehículos en servicio, las incorporaciones en camino y las solicitudes pendientes. También explicará qué preferencias de depósito y modelo pueden aplicarse.
 
 Todavía no hay versión instalable. La compatibilidad con el juego y otros gestores queda pendiente de pruebas.
+
+## Especificación del piloto
+
+- [Modelo funcional y políticas M01–M04](docs/pt-02.1/modelo.md)
+- [Glosario operativo](docs/pt-02.1/glosario.md)
+- [16 criterios propuestos para revisión](docs/pt-02.1/aceptacion.md)
+- [Agenda de PT-02.2](docs/pt-02.1/siguiente.md)
+
+Las cuatro políticas están ratificadas. Los criterios están pendientes de aprobación y de pruebas en el juego. La licencia queda por definir.
