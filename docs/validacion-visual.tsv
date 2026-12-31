@@ -1,0 +1,19 @@
+ID	Criterio de origen	Adaptación ZTM	Evidencia futura	Estado
+UI-AT01	Mismos roles 07A y B1	Revisar marca y tokens de ficha ZTM; no cambiar paleta por mod	Cotejo tokens fuente y captura comparativa	Pendiente nativa
+UI-AT02	Modo no altera herramientas, partida ni atajos	Cambiar apariencia sin alterar preferencias de línea o despacho	Comparar estado antes/después	Pendiente nativa
+UI-AT03	Estados distinguibles	Normal, hover, pressed, foco, activo y disabled en controles autorizados	Capturas e interacción; UI-D04 aplazada	Pendiente nativa
+UI-AT04	UI consume entrada sin clic sobre mundo	Clic en selector de línea, modelo o depósito no acciona mundo	Observación de entradas y estado	Pendiente nativa
+UI-AT05	Modo informativo no modifica	Consultar flota/diagnóstico sin solicitar ni retirar vehículos	F005 F096, conteo órdenes antes/después	Pendiente nativa
+UI-AT06	Preservar clics y confirmaciones	Modificar objetivo, modelos, depósito y volver a automático respetando contratos	ZTM F001 F002 F003 F019; comparar estado y cancelación	Pendiente nativa
+UI-AT07	Escala y resolución	Panel sin texto truncado ni cierre oculto	5 resoluciones × 4 escalas × 2 políticas admitidas, perfiles concretos pendientes	Pendiente nativa
+UI-AT08	ES/EN y pseudoexpansión	Nombre de línea/modelo largo, unidades, estado, acciones íntegros	Capturas y revisión manual	Pendiente nativa
+UI-AT09	Contraste efectivo	Contraste con fondos reales y opacidad	Medición compositada; opacidad aplazada	Pendiente nativa
+UI-AT10	Reconocimiento micro	Reconocer candidato ZTM y acciones genéricas a 16/24/32/48/64	Inspección de píxeles y prueba de reconocimiento	Pendiente nativa
+UI-AT11	Significado sin color	Manual/automático, selección agotada, conflicto, dato desconocido	Monocromo y simulación cromática F003 F097	Pendiente nativa
+UI-AT12	Alineación y repertorio	Totales, IDs de líneas, unidades y nombres	Fuente nativa, fallback, glifos, textos	Pendiente nativa
+UI-AT13	Sin reconstrucción por cuadro	Actualización de diagnóstico sin recrear tema o atlas estable	Perfilador y contador de instancias	Pendiente nativa
+UI-AT14	Liberación de recursos	Salir de ciudad o recargar sin estado visual residual	F099, perfiles y carga/descarga	Pendiente nativa
+UI-AT15	Independencia de acompañantes	ZTM ejecutable sin VS ni AVO ni otro mod Zelds	F086 F098, sesión independiente	Pendiente nativa
+UI-AT16	Integración y Harmony	Conservar contratos ratificados, comprobar parches solo al autorizar implementación	Regresión F001–F099 de los 16 criterios, PT-03	Pendiente nativa
+UI-AT17	Vacío, error, mixto y sin datos	Diferenciar lista agotada de desconocida, intervalo, datos contradictorios	F003 F005 F026 F096 F097, fixtures sintéticos	Pendiente nativa
+UI-AT18	Procedencia y permisos	Inventariar versión, licencia y derecho exacto de cada recurso	Manifiesto, PT-R03 PT-R04 PT-R05	Pendiente nativa

@@ -1,0 +1,21 @@
+# Entorno local y resultados de compilación
+.vs/
+.idea/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+# Juego, partidas y paquetes privados
+*.[Dd][Ll][Ll]
+*.exe
+*.pdb
+*.crp
+*.zip
+*.7z
+/private/
+/local/
+# Credenciales locales
+.env
+.env.*
+*.pfx
+*.key
