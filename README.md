@@ -14,3 +14,7 @@ Todavía no hay versión instalable. La compatibilidad con el juego y otros gest
 - [Agenda de PT-02.2](docs/pt-02.1/siguiente.md)
 
 Las cuatro políticas y los 16 criterios están ratificados como especificación. Las pruebas en el juego quedan pendientes. El código propio se distribuye bajo la licencia MIT. Consulta [la gobernanza](docs/gobernanza.md).
+
+## Identidad visual
+
+ZTM adopta el sistema documental común Zelds CS1 Mods. Consulta [la especificación de identidad](docs/identidad-visual.md). Los activos de producto y la aplicación nativa siguen sujetos a validación.

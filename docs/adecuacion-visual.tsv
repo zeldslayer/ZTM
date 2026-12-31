@@ -1,0 +1,11 @@
+Origen	Estado fuente	Disposición en ZTM
+UI-D01	RATIFICADA	Identidad común; roles específicos propuestos
+UI-D02	RATIFICADA	Retícula documental; dimensiones nativas por validar
+UI-D03	RATIFICADA	Jerarquía documental; preservar fuentes nativas
+UI-D04	APLAZADA	No implementar estados composables
+UI-D05	APLAZADA	No contratar ventana/panel por maqueta
+UI-D06	RATIFICADA	Preservar clic y confirmación de las acciones propias
+UI-D07	RATIFICADA	Conservar candidato ZTM; revisión micro y semántica pendiente
+UI-D08	APLAZADA	No implementar gramática de mapa o paletas externas
+UI-D09	APLAZADA	No modificar opacidad
+UI-D10	RATIFICADA	Sin biblioteca visual compartida inicial
