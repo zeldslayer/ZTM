@@ -18,3 +18,5 @@ Consulta [el modelo](docs/pt-02.1/modelo.md) y [los criterios ratificados](docs/
 - Consultar los [contratos PT-02.2 ratificados](docs/pt-02.2/Contratos_PT-02.2.md); preservar P01–P04, CT01–CT05 y A01–A46 ratificados; los casos permanecen sin ejecutar en CS1 y E01–E11 pendientes de PT-03. No convertir la especificación en código ni fijar APIs sin PT-03.
 
 Para reanudar trabajo, consulta [STATE.md](STATE.md) en el SHA del último corte privado antes de editar.
+
+- Aplicar [la integración GitHub](docs/pt-02.2/integracion-github.md): comprobar SHA esperado, no forzar referencias, ejecutar PQA-doc y mantener C01 privado. Los checks públicos no acreditan CS1.
