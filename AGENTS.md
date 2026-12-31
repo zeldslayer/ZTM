@@ -14,3 +14,5 @@ Consulta [el modelo](docs/pt-02.1/modelo.md) y [los criterios ratificados](docs/
 - Trabaja en ramas por etapa (docs/, feature/, fix/). Integra en main exclusivamente mediante PR autorizado. No fusiones automáticamente. Conserva la licencia MIT para material propio y las reservas sobre terceros.
 
 - Para documentación visual, aplicar [la identidad común](docs/identidad-visual.md). Preservar los tokens originales y las fuentes nativas de CS1 hasta validación. No publicar los recursos candidatos ni incorporar dependencias de diseño antes de verificar sus permisos y su aprobación.
+
+- Consultar los [contratos PT-02.2 en revisión](docs/pt-02.2/Contratos_PT-02.2.md); distinguir P01–P04 de las decisiones ratificadas. No convertir la especificación en código ni fijar APIs sin PT-03.

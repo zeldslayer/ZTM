@@ -1,0 +1,47 @@
+ID	Contrato	Criterios	Origen	Entorno	Precondición	Evento	Resultado observable	Control adverso	Estado
+A01	CT01	F001	V01	ZTM solo	Línea L presupuesto; otra K	Fijar 12 válido	L manual 12; K intacta	A/P/R inmediatos sin cambio; ninguna orden adicional	Pendiente CS1
+A02	CT01	F001	V01 V11	ZTM solo	Manual 12; rango positivo acreditado	Probar 0, -1, fracción, máximo+1, desbordamiento	Rechazo y último valor válido	Probar límites 1 y máximo válidos sin desbordar	Pendiente CS1
+A03	CT01	F001	V01	ZTM solo	Rango o control no verificables	Intentar edición	Control manual no habilitado	No inventar límite ni aplicar valor	Pendiente CS1
+A04	CT01	F002	V01	ZTM solo	L manual 12, nativo observable 8, P=2	Pasar a presupuesto y recargar	Modo presupuesto, O=8 si verificable	Valor manual recordado inactivo, P sin retirada ordenada	Pendiente CS1
+A05	CT01	F002	V01	ZTM solo	Modo manual, O nativo ilegible	Pasar a presupuesto	Modo presupuesto, O desconocido	Ninguna segunda imposición manual	Pendiente CS1
+A06	CT01	F004	V01 V11	ZTM solo	9 A, 2 P, 1 R; un A vacío	Refrescar panel	A=9, P=2, R=1; sin solapamiento	No excluir A vacío ni contar R como cobertura	Pendiente CS1
+A07	CT01	F005 F004	V11	ZTM solo	O12 A9 P2 S1	Materializar petición enlazada	A9 P3 S0; N=0	Refrescar dos veces sin duplicar	Pendiente CS1
+A08	CT01	F005 F004	V11	ZTM solo	A9 P3 S0	Unidad llega por primera vez a parada	A10 P2 S0; mantiene cobertura	Eventos repetidos no crean dos unidades	Pendiente CS1
+A09	CT01	F005	V11	ZTM solo	Petición y vehículo con enlace incierto	Refrescar	Marcar parcial y S no confirmada	No sumar ambos ni emitir otra petición	Pendiente CS1
+A10	CT01	F004 F005	V11	ZTM solo	Unidad en servicio	Confirmar retirada y posterior desvinculación	Sale de A, después de R	Retirada no equivale a destrucción inmediata	Pendiente CS1
+A11	CT01	F005 F096	V11	ZTM solo	O12 A9 P2 S1	Cancelar confirmadamente la petición	S0 y N1	S desaparecida sin prueba de cancelación pasa a desconocida	Pendiente CS1
+A12	CT01	F002 F005 F083	V01 V11	ZTM solo	Petición vigente y modo presupuesto	Guardar y recargar	Modo restituido, solicitudes reobservadas	No reemitir ni reconstruir órdenes antiguas	Pendiente CS1
+A13	CT02	F019	V02	ZTM solo	L y K, A y B elegibles	Designar A para L	Preferencia solo L y siguiente origen elegible acreditado	Liberar a automático y comprobar que A no se reactiva	Pendiente CS1
+A14	CT02	F021 F019	V02	ZTM+VS	A preferido temporalmente inactivo, B compatible	Observar siguiente incorporación desde B	A preferido suspendido, B origen efectivo	Sin ciclos de envío/retorno ni modificar K	Pendiente CS1
+A15	CT02	F021	V02	ZTM+VS	A recuperado con unidad de B activa	Observar siguiente alta elegible	Retorno a A; unidad B permanece y conserva origen	La recuperación no retira B	Pendiente CS1
+A16	CT02	F020 F099	V02 V06	ZTM solo	A demolido, nueva instalación con mismo ID	Intentar despacho y recargar	Asociación previa invalidada; exige elección nueva	No confundir reemplazo con recuperación	Pendiente CS1
+A17	CT02	F020	V02	ZTM+VS	Depósito A incompatible; B compatible	Evaluar alternativas	Nunca forzar A; comunicar causa y B	Excepción externa no habilita A técnicamente	Pendiente CS1
+A18	CT02	F020 F021	V02 V11	ZTM solo	A inactivo, ninguna alternativa acreditada	Refrescar diagnóstico	Sin oferta si se demuestra; desconocida si incompleta	No reintentos ilimitados, no orden adicional	Pendiente CS1
+A19	CT02	F019	V02	ZTM solo	Modalidad sin depósito fuera del piloto	Consultar alcance	Selector no aplicable, no origen ficticio	Sin intervenir modalidad no autorizada	Pendiente CS1
+A20	CT02	F020 F099	V06	ZTM solo	Identidad del depósito incierta tras recarga	Reevaluar	Aislar asociación, informar incertidumbre	No elegir por número o nombre	Pendiente CS1
+A21	CT02	F020 F021	V02 V11	ZTM+VS	A suspendido, B/C compatibles	Observar selección ordinaria	Candidato elegible, sin ranking prometido (P02)	Si exclusión no garantizable, deshabilitar intervención	Pendiente CS1
+A22	CT03	F003	V01 V04	ZTM solo	Modelos A/B admisibles; C fuera	Personalizar A/B y recargar	Selección preservada; no imponer C	Sin proporciones, sin retirar flota previa	Pendiente CS1
+A23	CT03	F003	V01	ZTM solo	Lista válida A/B	Intentar guardar lista vacía	Conservar A/B y avisar (P01)	Automático solo por acción expresa	Pendiente CS1
+A24	CT03	F026 F003	V05 V11	ZTM solo	A/B seleccionados, B ausente	Recargar y reaparecer B acreditado	B ausente y luego reevaluado; A se conserva	No identificar ausencia con incompatibilidad	Pendiente CS1
+A25	CT03	F003 F026	V05	ZTM solo	A/B ausentes confirmados	Observar y volver a automático	Lista agotada preservada hasta cambio expreso	No forzar C; recuperación espontánea de A reevaluable	Pendiente CS1
+A26	CT03	F026 F099	V06 V11	ZTM solo	B ausente; modelo de nombre parecido reaparece	Reevaluar con identidad dudosa	Preservar y aislar B (P03)	No activar por coincidencia nominal	Pendiente CS1
+A27	CT03	F027	V03	ZTM+AVO	Capacidad efectiva 80	Cambiar a 95 vía AVO y refrescar	95 plazas/vehículo	No escritura de ZTM ni confundir ocupación	Pendiente CS1
+A28	CT03	F027	V03	ZTM solo	Capacidad nativa legible	Refrescar y retirar fuente; uno de varios modelos ilegible	Mostrar valor observable y desconocido al perderlo	No total de flota con capacidad incompleta	Pendiente CS1
+A29	CT03	F026 F003	V05	ZTM+VS	Candidatos con modalidad incompatible o regla desconocida	Reevaluar	Imposibilidad conocida separada de desconocido	No anunciar agotamiento si queda evaluación desconocida	Pendiente CS1
+A30	CT04	F096	V11	ZTM solo	O12 A9 P2 S1	Consultar y cancelar confirmadamente	D3 N0; después D3 N1	Solo diagnóstico no emite órdenes	Pendiente CS1
+A31	CT04	F096	V11	ZTM solo	O12 A9 P2 S desconocida	Consultar	D3 N0–1; S desconocida	Con P desconocida y A acreditada D3, N desconocida	Pendiente CS1
+A32	CT04	F096	V11	ZTM solo	O desconocido o A/P no separables	Consultar	Indicadores afectados desconocidos	No usar cero ni observación antigua como actual	Pendiente CS1
+A33	CT04	F096	V11	ZTM solo	O8 A9 P0 S desconocida	Consultar	D0 N0 como cota y S desconocida (P04)	Sin retirada por exceso ni suponer S0	Pendiente CS1
+A34	CT04	F097	V05	ZTM+VS+AVO	Listas verificadas disjuntas; fuente disponible	Retirar acceso a fuente y reevaluar	Conflicto probado pasa a desconocido	Si VS ausente, no aplicable; no lista vacía	Pendiente CS1
+A35	CT04	F098 F097	V04 V12	ZTM+VS+AVO	AVO restringe X; VS excepción explícita A; B sin excepción	Comparar ZTM con VS/AVO solos	A puede admitir X si técnica y lista propia compatibles; B restringido	No extender excepción ni tocar listas ajenas	Pendiente CS1
+A36	CT04	F098 F097	V04 V05	ZTM+VS+AVO	Excepción A permite X; línea excluye X o X físicamente inválido	Evaluar pareja	No forzar X; identificar causa propia/técnica	Excepción local no elimina ambas restricciones	Pendiente CS1
+A37	CT04	F097 F098	V05 V12	ZTM solo / ZTM+VS / ZTM+AVO / ambos	Complementos presentes o ausentes con iguales preferencias	Comparar los cuatro entornos y pérdida de lectura	Ausencia no aplicable; presencia ilegible desconocida; preferencias conservadas	Si regla propia no garantizable, intervención suspendida	Pendiente CS1
+A38	CT04	F096 F097	V02 V05	ZTM+VS	Depósito inactivo demostrado, otra posible causa sin evidencia	Consultar déficit y causas	Hecho e hipótesis etiquetados por fuente y corte	Ningún diagnóstico genera despacho	Pendiente CS1
+A39	CT05	F083	V01	ZTM solo	Configuración propia conocida, ciudad continua	Guardar/recargar	Preferencias y modo preservados	No restaurar telemetría ni órdenes	Pendiente CS1
+A40	CT05	F083	V06	ZTM solo	Formato futuro, corrupto o incompleto	Intentar cargar y guardar	Contenido desconocido preservado, avisar y detener escrituras afectadas	Si ámbito no distinguible bloquear todas las escrituras propias	Pendiente CS1
+A41	CT05	F083 F098	V12	ZTM+VS+AVO	Datos ajenos IPT/VS/AVO	Cargar y guardar ZTM	Ninguna importación ni escritura de claves ajenas	Comparar copias antes/después	Pendiente CS1
+A42	CT05	F086	V07	ZTM+gestor integral	Solapamiento de escritura	Probar dos órdenes de carga, retirar conflicto y reevaluar sesión limpia	Escritura conflictiva inhibida; posterior revalidación	No retirar parche ajeno ni duplicar instalación propia	Pendiente CS1
+A43	CT05	F086	V07	ZTM+VS / ZTM+AVO	Complemento opcional sin gestor integral	Cargar y reevaluar	No bloqueo integral automático; CT04 rige	Deshabilitar solo lo no verificable	Pendiente CS1
+A44	CT05	F099	V06	ZTM solo	Línea viva A con preferencia	Renombrar y renumerar visualmente	Preferencias conservadas si identidad continua	Eliminar/recrear mismo número da entidad nueva	Pendiente CS1
+A45	CT05	F099 F083	V06	ZTM solo	Dos ciudades con mismo ID de línea o edificio	Cambiar ciudad y cargar contexto dudoso	Sin herencia; vínculo incierto aislado	No asociar por ID reutilizado	Pendiente CS1
+A46	CT05	F083 F086 F099	V07 V12	ZTM+VS+AVO	Partida de prueba con preferencias	Retirar complemento y ZTM en copias separadas, recargar	Sin escrituras ajenas; ciudad cargable si evidencia lo demuestra	No afirmar persistencia de mod ausente; liberar recursos propios	Pendiente CS1

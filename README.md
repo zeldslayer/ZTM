@@ -18,3 +18,7 @@ Las cuatro políticas y los 16 criterios están ratificados como especificación
 ## Identidad visual
 
 ZTM adopta el sistema documental común Zelds CS1 Mods. Consulta [la especificación de identidad](docs/identidad-visual.md). Los activos de producto y la aplicación nativa siguen sujetos a validación.
+
+## Contratos PT-02.2
+
+[Especificación detallada para ratificación](docs/pt-02.2/README.md). Cuatro contratos funcionales y uno transversal, 46 casos pendientes de prueba y 11 preguntas técnicas para PT-03. Se mantienen los requisitos y la identidad visual anteriores.
