@@ -1,13 +1,13 @@
 # ZTM · Estado de continuidad
 
 - Proyecto: Zeld Transit Manager (WF-PT-0001); CS1, piloto autobuses urbanos.
-- Etapa: PT-02.2-GH-RAT-EXEC, gobernanza ratificada, ejecución progresiva. PT-03 aún no autorizado.
+- Etapa: PT-02.2-GH-RAT-EXEC, gobernanza ratificada, protecciones configuradas. PT-03 aún no autorizado.
 - Rama de trabajo: `docs/pt-02.1-rat`; PR #1 abierto; no fusionar sin autorización expresa.
 - Base: BL01 inmutable; C01 privado, 286 claves (278 previas intactas y 8 disposiciones PT22-GH nuevas). Conservar 60 decisiones, 101 capacidades, 16 F, 12 V, cinco reservas y 18 pruebas visuales pendientes.
 - Ratificado: M01–M04, 16 criterios F, P01–P04, CT01–CT05 y A01–A46. Los 46 casos siguen sin ejecutar.
 - Pendiente: E01–E11, validación CS1, símbolo e identidad nativa. No implementación ni distribución.
 
-- Integración GitHub: [PT22-GH01–PT22-GH08](docs/pt-02.2/integracion-github.md). PQA-doc probado en rama aislada; verificar check y rulesets efectivos antes de integrar. No crear tags hasta nueva autorización.
+- Integración GitHub: [PT22-GH01–PT22-GH08](docs/pt-02.2/integracion-github.md). PQA-doc probado en rama aislada y PR #1; check obligatorio en main y ruleset baseline-* activos. Verificar estado real antes de integrar. No crear tags hasta nueva autorización.
 
 ## Recuperación
 1. Consulta AGENTS.md y este archivo en el SHA exacto del PR indicado en el último checkpoint privado.
